@@ -59,5 +59,4 @@ Currently an algorithmic MVP. Mobile app development is the next step.
 
 ---
 
-*Submitted to IPOPHL SRT Innovation Cup Year 6 | 2026*
 *Built by a student team from Davao, Philippines.*
